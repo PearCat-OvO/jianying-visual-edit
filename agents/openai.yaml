@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映可视化剪辑"
+  short_description: "按剧本和素材判断剪辑方式，检查首尾帧，操作剪映完成画面与声音"
+  default_prompt: "请用 $jianying-visual-edit 分析我的素材和剧本，判断适合的剪辑方式，检查镜头衔接并在剪映中完成可编辑草稿。"
